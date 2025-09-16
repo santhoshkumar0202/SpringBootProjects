@@ -1,0 +1,5 @@
+.metadata/
+.plugins/
+*.tmp
+*.log
+*.bak
