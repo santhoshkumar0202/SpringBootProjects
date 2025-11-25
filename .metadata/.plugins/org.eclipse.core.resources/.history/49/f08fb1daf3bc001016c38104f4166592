@@ -1,0 +1,21 @@
+package com.security.springSecurity_codesnippet.util;
+
+import java.util.Date;
+
+import io.jsonwebtoken.Jwts;
+import io.jsonwebtoken.security.Keys;
+
+public class Jwtutill {
+private long expiretime=1000*60*60;
+private String secret="mysecret-pass-key-15sdasasdasda";
+private String key =Keys.hmacShaKeyFor(secret.getBytes());
+	String generatetoken(String username){
+		
+	Jwts.builder()
+	.setSubject(username)
+	.setIssuedAt( new Date())
+	.setExpiration(new Date(System.currentTimeMillis()+expiretime))
+	.signWith(null, null)i
+		return "null";
+	}
+}

@@ -1,0 +1,10 @@
+package com.vcube.springbootproject02;
+@component
+public class Desktop implements Computer {
+
+	@Override
+	public void getInformation() {
+		System.out.println("desktop");
+	}
+
+}

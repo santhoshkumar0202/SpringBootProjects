@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;springmvc/src/main/webapp/index.jsp&apos; to &apos;hello.jsp&apos;" description="Rename resource &apos;index.jsp&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/webapp/index.jsp" name="hello.jsp" stamp="1755679836356" updateReferences="true"/>&#x0A;<refactoring comment="Rename resource &apos;springmvc/src/main/webapp/hello.jsp&apos; to &apos;index.jsp&apos;" description="Rename resource &apos;hello.jsp&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/webapp/hello.jsp" name="index.jsp" stamp="1755680029116" updateReferences="true"/>
+</session>

@@ -1,0 +1,6 @@
+package com.vcube.springbootproject02;
+
+public class Desktop implements Computer {
+
+
+}

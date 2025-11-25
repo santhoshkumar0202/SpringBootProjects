@@ -1,0 +1,12 @@
+package com.security.springSecurity_codesnippet.util;
+
+import io.jsonwebtoken.JwtBuilder;
+
+public class Jwtutill {
+
+	String generatetoken(){
+		
+	
+		return "null";
+	}
+}

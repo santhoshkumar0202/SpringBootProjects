@@ -1,0 +1,21 @@
+package com.pack;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+@Controller
+public class EmployeeController {
+public void main(String[] args) {
+	scanner sc= new scanner(system.in);
+}
+
+	@RequestMapping("/")
+	String startup() {
+		return "start";
+	}
+	@RequestMapping("/submit")
+	String output() {
+		return "output";
+	}
+	
+}
